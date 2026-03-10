@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Lizbeth ❤️</title>
+
+<style>
+body{
+    margin:0;
+    overflow:hidden;
+    background:linear-gradient(#ff9ecb,#ffc0cb);
+    font-family:Arial, sans-serif;
+}
+
+h1{
+    position:absolute;
+    width:100%;
+    text-align:center;
+    top:40%;
+    color:white;
+    font-size:50px;
+    text-shadow:0 0 10px #ff0066;
+}
+
+.rosa{
+    position:absolute;
+    font-size:30px;
+    animation:caer linear infinite;
+}
+
+@keyframes caer{
+    0%{
+        transform:translateY(-10vh) rotate(0deg);
+    }
+    100%{
+        transform:translateY(110vh) rotate(360deg);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Te amo Lizbeth 🌹❤️</h1>
+
+<script>
+function crearRosa(){
+    const rosa = document.createElement("div");
+    rosa.classList.add("rosa");
+    rosa.innerHTML = "🌹";
+
+    rosa.style.left = Math.random()*100 + "vw";
+    rosa.style.animationDuration = (3 + Math.random()*5) + "s";
+
+    document.body.appendChild(rosa);
+
+    setTimeout(()=>{
+        rosa.remove();
+    },8000);
+}
+
+setInterval(crearRosa,300);
+</script>
+
+</body>
+</html>
